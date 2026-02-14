@@ -1,0 +1,24 @@
+*{
+background-image: url(/images/virat\ kholi.jpg);
+background-size: cover;
+background-attachment: fixed;
+}
+h1{
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+.container img{
+    width: 200px;
+    height: 300px;
+    display: flex ;
+}
+.container{
+    float: left;
+    margin: 70px;
+    padding: 15px;
+    border: 2px  solid white;
+    border-radius: 15px;
+    width: 200px;
+
+}

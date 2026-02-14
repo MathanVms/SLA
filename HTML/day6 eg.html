@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+</head>
+
+<body>
+
+  <header id="siteHeader" class="header">
+    <h1>College Student Portal</h1>
+    <p><strong>Manage student information easily</strong></p>
+  </header>
+
+  <nav class="nav">
+    <a href="#form">Admission</a> |
+    <a href="#table">Records</a> |
+    <a href="#embed">Location</a> 
+  </nav>
+
+  <main>
+
+    <section id="form" class="section">
+      <h2>Admission Form</h2>
+
+      <form>
+        <label>Full Name:</label><br>
+        <input type="text" placeholder="Student name" required><br><br>
+
+        <label>Mobile Number:</label><br>
+        <input type="tel" placeholder="10-digit number" required pattern="[0-9]{10}"><br><br>
+
+        <label>Email ID:</label><br>
+        <input type="email" placeholder="example@mail.com" required><br><br>
+
+        <label>Course:</label><br>
+        <select required>
+          <option value="">Select</option>
+          <option>BCA</option>
+          <option>BSc CS</option>
+          <option>BCom</option>
+        </select><br><br>
+
+        <label>Address:</label><br>
+        <textarea placeholder="Enter address" required></textarea><br><br>
+
+        <button type="submit">Apply</button>
+      </form>
+    </section>
+
+    <section id="table" class="section">
+      <h2>Student Records</h2>
+
+      <table border="1">
+        <tr>
+          <th>Register No</th>
+          <th>Name</th>
+          <th>Department</th>
+        </tr>
+        <tr>
+          <td>413</td>
+          <td>Sanjay</td>
+          <td>BE CSE</td>
+        </tr>
+        <tr>
+          <td>425</td>
+          <td>Selvam</td>
+          <td>BE ECE</td>
+        </tr>
+      </table>
+    </section>
+
+    <section class="section">
+      <h2>Clubs</h2>
+      <ul>
+        <li>Science Club</li>
+        <li>Sports Club</li>
+        <li>Literary Club</li>
+      </ul>
+
+      <h2>Event Schedule</h2>
+      <ol>
+        <li>Orientation</li>
+        <li>Workshop</li>
+        <li>Cultural Fest</li>
+      </ol>
+    </section>
+
+    <section id="embed" class="section">
+      <h2>College Location</h2>
+
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3944.5208494178178!2d77.63630317477585!3d8.6419110914048!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b041541b6a1c2c9%3A0xe263a883aa74c9d3!2sPSN%20College%20of%20Engineering%20and%20Technology!5e0!3m2!1sen!2sin!4v1770139700229!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p><small> 2026 College Student Portal</small></p>
+  </footer>
+ 
+</body>
+</html>
